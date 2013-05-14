@@ -2,3 +2,5 @@ Check out these pages using CSS Modal already.
 
 * [SAP Data Center](http://sapdatacenter.com/)
 * [drublic.de](http://drublic.de/)
+* [Umantis Talent Management](http://www.umantis.com/en/)
+* [Anselm Urban](http://aurban.me/)
