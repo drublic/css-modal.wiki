@@ -1,4 +1,4 @@
 Check out these pages using CSS Modal already.
 
-* [SAP Datacenter](http://sapdatacenter.com/)
+* [SAP Data Center](http://sapdatacenter.com/)
 * [drublic.de](http://drublic.de/)
