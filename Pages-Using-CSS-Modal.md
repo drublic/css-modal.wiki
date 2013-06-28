@@ -6,3 +6,4 @@ Check out these pages using CSS Modal already.
 * [Anselm Urban](http://aurban.me/)
 * [AngularJS Modal Date and Time Pickers](http://orbital.co.nz/dev/angular/angular-pickers/)
 * [Alinox](http://alinox.com/#swiss-ply-movie)
+* [Pension Am Alten Waschhaus] (http://pension-am-alten-waschhaus.de/)
